@@ -1,0 +1,307 @@
+{
+  "posters": [
+    {
+      "id": "real-chile-07-c",
+      "title": "Estrella vs Real Chile · 07-c",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-07-c.webp",
+      "layers": "/estrella/plantillas/real-chile-07-c/capas.json"
+    },
+    {
+      "id": "real-chile-06",
+      "title": "Estrella vs Real Chile · 06",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-06.webp",
+      "layers": "/estrella/plantillas/real-chile-06/capas.json"
+    },
+    {
+      "id": "real-chile-04-b",
+      "title": "Estrella vs Real Chile · 04-b",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-04-b.webp",
+      "layers": "/estrella/plantillas/real-chile-04-b/capas.json"
+    },
+    {
+      "id": "real-chile-05",
+      "title": "Estrella vs Real Chile · 05",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-05.webp",
+      "layers": "/estrella/plantillas/real-chile-05/capas.json"
+    },
+    {
+      "id": "real-chile-03",
+      "title": "Estrella vs Real Chile · 03",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-03.webp",
+      "layers": "/estrella/plantillas/real-chile-03/capas.json"
+    },
+    {
+      "id": "real-chile-02",
+      "title": "Estrella vs Real Chile · 02",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-02.webp",
+      "layers": "/estrella/plantillas/real-chile-02/capas.json"
+    },
+    {
+      "id": "real-chile-01",
+      "title": "Estrella vs Real Chile · 01",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-01.webp",
+      "layers": "/estrella/plantillas/real-chile-01/capas.json"
+    },
+    {
+      "id": "real-chile-04",
+      "title": "Estrella vs Real Chile · 04",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-04.webp",
+      "layers": "/estrella/plantillas/real-chile-04/capas.json"
+    },
+    {
+      "id": "real-chile-07-b",
+      "title": "Estrella vs Real Chile · 07-b",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-07-b.webp",
+      "layers": "/estrella/plantillas/real-chile-07-b/capas.json"
+    },
+    {
+      "id": "real-chile-07",
+      "title": "Estrella vs Real Chile · 07",
+      "category": "Match Day",
+      "image": "/estrella/galeria/real-chile-07.webp",
+      "layers": "/estrella/plantillas/real-chile-07/capas.json"
+    },
+    {
+      "id": "campeonas-01",
+      "title": "Celebración dorada",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-01.webp",
+      "layers": "/estrella/plantillas/campeonas-01/capas.json"
+    },
+    {
+      "id": "match-01",
+      "title": "Collage de partido",
+      "category": "Match Day",
+      "image": "/estrella/galeria/match-01.webp",
+      "layers": "/estrella/plantillas/match-01/capas.json"
+    },
+    {
+      "id": "resultado-06",
+      "title": "La foto del equipo",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-06.webp",
+      "layers": "/estrella/plantillas/resultado-06/capas.json"
+    },
+    {
+      "id": "campeonas-02",
+      "title": "Campeonas Invictas · 02",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-02.webp",
+      "layers": "/estrella/plantillas/campeonas-02/capas.json"
+    },
+    {
+      "id": "campeonas-03",
+      "title": "Campeonas Invictas · 03",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-03.webp",
+      "layers": "/estrella/plantillas/campeonas-03/capas.json"
+    },
+    {
+      "id": "campeonas-04",
+      "title": "Campeonas Invictas · 04",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-04.webp",
+      "layers": "/estrella/plantillas/campeonas-04/capas.json"
+    },
+    {
+      "id": "campeonas-05",
+      "title": "Campeonas Invictas · 05",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-05.webp",
+      "layers": "/estrella/plantillas/campeonas-05/capas.json"
+    },
+    {
+      "id": "campeonas-06",
+      "title": "Campeonas Invictas · 06",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-06.webp",
+      "layers": "/estrella/plantillas/campeonas-06/capas.json"
+    },
+    {
+      "id": "match-02",
+      "title": "Match Day · 02",
+      "category": "Match Day",
+      "image": "/estrella/galeria/match-02.webp",
+      "layers": "/estrella/plantillas/match-02/capas.json"
+    },
+    {
+      "id": "match-03",
+      "title": "Match Day · 03",
+      "category": "Match Day",
+      "image": "/estrella/galeria/match-03.webp",
+      "layers": "/estrella/plantillas/match-03/capas.json"
+    },
+    {
+      "id": "match-04",
+      "title": "Match Day · 04",
+      "category": "Match Day",
+      "image": "/estrella/galeria/match-04.webp",
+      "layers": "/estrella/plantillas/match-04/capas.json"
+    },
+    {
+      "id": "match-05",
+      "title": "Match Day · 05",
+      "category": "Match Day",
+      "image": "/estrella/galeria/match-05.webp",
+      "layers": "/estrella/plantillas/match-05/capas.json"
+    },
+    {
+      "id": "match-06",
+      "title": "Match Day · 06",
+      "category": "Match Day",
+      "image": "/estrella/galeria/match-06.webp",
+      "layers": "/estrella/plantillas/match-06/capas.json"
+    },
+    {
+      "id": "resultado-01",
+      "title": "Resultado 11 de diciembre · 01",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-01.webp",
+      "layers": "/estrella/plantillas/resultado-01/capas.json"
+    },
+    {
+      "id": "resultado-02",
+      "title": "Resultado 11 de diciembre · 02",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-02.webp",
+      "layers": "/estrella/plantillas/resultado-02/capas.json"
+    },
+    {
+      "id": "resultado-03",
+      "title": "Resultado 11 de diciembre · 03",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-03.webp",
+      "layers": "/estrella/plantillas/resultado-03/capas.json"
+    },
+    {
+      "id": "resultado-04",
+      "title": "Resultado 11 de diciembre · 04",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-04.webp",
+      "layers": "/estrella/plantillas/resultado-04/capas.json"
+    },
+    {
+      "id": "resultado-05",
+      "title": "Resultado 11 de diciembre · 05",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-05.webp",
+      "layers": "/estrella/plantillas/resultado-05/capas.json"
+    },
+    {
+      "id": "resultado-07",
+      "title": "Resultado 11 de diciembre · 07",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-07.webp",
+      "layers": "/estrella/plantillas/resultado-07/capas.json"
+    },
+    {
+      "id": "resultado-08",
+      "title": "Resultado 11 de diciembre · 08",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-08.webp",
+      "layers": "/estrella/plantillas/resultado-08/capas.json"
+    },
+    {
+      "id": "resultado-09",
+      "title": "Resultado 11 de diciembre · 09",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-09.webp",
+      "layers": "/estrella/plantillas/resultado-09/capas.json"
+    },
+    {
+      "id": "md-cinco-franjas",
+      "title": "Match Day · cinco franjas",
+      "category": "Match Day",
+      "image": "/estrella/galeria/md-cinco-franjas.webp",
+      "scene": "/estrella/plantillas/md-cinco-franjas/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "md-mosaico-azul",
+      "title": "Match Day · mosaico azul",
+      "category": "Match Day",
+      "image": "/estrella/galeria/md-mosaico-azul.webp",
+      "scene": "/estrella/plantillas/md-mosaico-azul/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "md-cartas-de-juego",
+      "title": "Match Day · cartas de juego",
+      "category": "Match Day",
+      "image": "/estrella/galeria/md-cartas-de-juego.webp",
+      "scene": "/estrella/plantillas/md-cartas-de-juego/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "md-duelo-de-escudos",
+      "title": "Match Day · duelo de escudos",
+      "category": "Match Day",
+      "image": "/estrella/galeria/md-duelo-de-escudos.webp",
+      "scene": "/estrella/plantillas/md-duelo-de-escudos/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "md-la-camiseta",
+      "title": "Match Day · la camiseta",
+      "category": "Match Day",
+      "image": "/estrella/galeria/md-la-camiseta.webp",
+      "scene": "/estrella/plantillas/md-la-camiseta/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "resultado-bajo-las-luces",
+      "title": "Resultado · bajo las luces",
+      "category": "Resultados",
+      "image": "/estrella/galeria/resultado-bajo-las-luces.webp",
+      "scene": "/estrella/plantillas/resultado-bajo-las-luces/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "alineacion-once-inicial",
+      "title": "Alineación · once inicial",
+      "category": "Alineación",
+      "image": "/estrella/galeria/alineacion-once-inicial.webp",
+      "scene": "/estrella/plantillas/alineacion-once-inicial/escena.json",
+      "collection": "pinterest"
+    },
+    {
+      "id": "campeonas-noche-de-copa",
+      "title": "Campeonas · noche de copa",
+      "category": "Campeonas",
+      "image": "/estrella/galeria/campeonas-noche-de-copa.webp",
+      "scene": "/estrella/plantillas/campeonas-noche-de-copa/escena.json",
+      "collection": "pinterest"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Escudo de Estrella",
+      "src": "/estrella/recursos/estrella.png"
+    },
+    {
+      "title": "Escudo de Estrella · azul",
+      "src": "/estrella/recursos/estrella-azul.png"
+    },
+    {
+      "title": "Escudo Bandera de Chile",
+      "src": "/estrella/recursos/bandera.png"
+    },
+    {
+      "title": "Copa del campeonato",
+      "src": "/estrella/recursos/copa.png"
+    },
+    {
+      "title": "Equipo del 11 de diciembre",
+      "src": "/estrella/recursos/equipo.webp"
+    }
+  ]
+}
