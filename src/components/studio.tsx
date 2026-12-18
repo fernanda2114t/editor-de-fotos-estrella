@@ -1,5 +1,6 @@
 "use client";
 
+import { DriveConnection } from "./drive-connection";
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Check, ChevronDown, FolderOpen, ImageIcon, LayoutGrid, Layers3, Plus, Search, Shield, SlidersHorizontal, Star } from "lucide-react";
@@ -149,6 +150,7 @@ export function Studio() {
             <Icon size={20} /><span>{text}</span>
           </button>
         ))}</nav>
+        <DriveConnection />
         <div className="nav-bottom">
           <div className="local-icon"><Shield size={18} /></div>
           <div><strong>Estudio local</strong><small>Guardado en la galería</small></div>

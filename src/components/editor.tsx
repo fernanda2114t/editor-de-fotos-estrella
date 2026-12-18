@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type ChangeEvent } from "react";
 import { Canvas, FabricObject, IText, Path, PencilBrush, Rect, util, type Point } from "fabric";
 import {
-  AlignCenter, AlignLeft, AlignRight, ArrowDown, ArrowLeft, ArrowUp, Copy, Download, Eraser, Eye, EyeOff, ImagePlus, Layers3,
+  AlignCenter, AlignLeft, AlignRight, ArrowDown, ArrowLeft, ArrowUp, Copy, Download, Eraser, Eye, EyeOff, FolderOpen, ImagePlus, Layers3,
   WandSparkles, Lock, Minus, MousePointer2, PaintBucket, Pencil, PersonStanding, Plus, Redo2, RotateCcw, RotateCw, Save, Scan, Shapes, Square, Trash2, Type, Unlock, Undo2,
 } from "lucide-react";
 import {
@@ -11,6 +11,7 @@ import {
   hasLayer, layerStack, layerWidth, reviseText, snapshot, type LayerKind, type TextAlignment,
 } from "@/lib/canvas";
 import { ContourImage, applyContourLayer, DEFAULT_CONTOUR, prepareContour, type ContourStyle } from "@/lib/contour-image";
+import { ContentPanel } from "./content-panel";
 import { ContourToolbar } from "./contour-toolbar";
 import { ShapesPicker, type ShapeIntent } from "./shapes-picker";
 import type { FootballShape } from "@/lib/football-shapes";
@@ -150,6 +151,7 @@ export function Editor({ source, resources, onClose, onSaved }: {
   const [shapePicker, setShapePicker] = useState<ShapeIntent | null>(null);
   const [contourBusy, setContourBusy] = useState(false);
   const contourRequest = useRef(0);
+  const [contentOpen, setContentOpen] = useState(false);
   const [panel, setPanel] = useState<"layers" | "resources">("layers");
   const [historyView, setHistoryView] = useState({ undo: false, redo: false });
   const [percent, setPercent] = useState(0);
@@ -1214,6 +1216,10 @@ export function Editor({ source, resources, onClose, onSaved }: {
         <aside className="editor-tools" aria-label="Herramientas del lienzo">
           <button className={tool === "select" ? "tool active" : "tool"} aria-label="Seleccionar" aria-pressed={tool === "select"} title="Seleccionar"
             onClick={() => setTool("select")}><MousePointer2 size={21} /></button>
+          <button className={contentOpen ? "tool labeled-tool active" : "tool labeled-tool"} aria-expanded={contentOpen}
+            title="Contenido" disabled={!ready} onClick={() => setContentOpen(open => !open)}>
+            <FolderOpen size={21}/><span>Contenido</span>
+          </button>
           <button className="tool" aria-label="Agregar texto" title="Agregar texto" disabled={!ready} onClick={placeText}><Type size={21} /></button>
           <button className="tool" aria-label="Subir imagen" title="Subir imagen" disabled={!ready} onClick={() => upload.current?.click()}><ImagePlus size={21} /></button>
           <button type="button" className={tool === "frame" ? "tool labeled-tool active" : "tool labeled-tool"}
@@ -1252,6 +1258,7 @@ export function Editor({ source, resources, onClose, onSaved }: {
           </button>
         </aside>
         <div className="work-area">
+          {contentOpen && <ContentPanel resources={resources} insert={imageAction} close={() => setContentOpen(false)} />}
           <div ref={viewport} className="work-viewport" onScroll={positionQuickTools}>
             <div className="artboard">
               <div className="poster-surface">
